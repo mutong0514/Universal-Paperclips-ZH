@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "宇宙回形针 · 简体中文",
+  "description": "在 Universal Paperclips 官网页面上显示简体中文，固定数字与按钮排版。非官方个人用界面。",
+  "version": "1.0.0",
+  "content_scripts": [{
+    "matches": ["https://www.decisionproblem.com/paperclips/index2.html*", "https://decisionproblem.com/paperclips/index2.html*"],
+    "js": ["zh.js"],
+    "run_at": "document_idle"
+  }]
+}
